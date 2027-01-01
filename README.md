@@ -33,6 +33,7 @@
 |2025-11| Break the Checkbox | Break the Checkbox: Challenging Closed-Style Evaluations of Cultural Alignment in LLMs | [EMNLP25](https://aclanthology.org/2025.emnlp-main.3.pdf) | - |
 |2025-11| Biased Tales | Biased Tales: Cultural and Topic Bias in Generating Children's Stories | [EMNLP25](https://aclanthology.org/2025.emnlp-main.4.pdf) | - |
 |2025-11| CoBia | CoBia: Constructed Conversations Can Trigger Otherwise Concealed Societal Biases in LLMs | [EMNLP25](https://aclanthology.org/2025.emnlp-main.156.pdf) | - |
+|2025-11| PersonaEvolve | Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations | [EMNLP25](https://aclanthology.org/2025.emnlp-main.1562/) | [Github](https://github.com/HATS-ICT/PersonaEvolve) |
 |2025-07| Distributional Alignment | Distributional Alignment: Simulating Specific Demographic Groups | [ACL25](https://aclanthology.org/2025.acl-long.2/) | - |
 |2025-07| PsyDT | PsyDT: Digital Twin of Psychological Counselor | [ACL25](https://aclanthology.org/2025.acl-long.55/) | - |
 |2025-07| Personality-Guided Code | Personality-Guided Code Generation Using Large Language Models | [ACL25](https://aclanthology.org/2025.acl-long.54/) | - |
